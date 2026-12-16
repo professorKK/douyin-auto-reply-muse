@@ -1,0 +1,14 @@
+# 本地真实配置与记录，禁止提交公开仓库
+config.local.yaml
+config.local.yml
+抖音回复记录.md
+**/抖音回复记录.md
+!templates/抖音回复记录.template.md
+设置.ini
+error.log
+*.log
+.env
+*credentials*
+*secret*
+__pycache__/
+.DS_Store

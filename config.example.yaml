@@ -1,0 +1,40 @@
+# 复制为本地配置后填写；不要把填好的真实配置提交到公开仓库。
+owner:
+  public_name: ""            # 对外称呼，别人问名字时只说这个
+  real_name_policy: "保密，不透露"
+assistant:
+  name: "Muse"               # 回复中自称；有专属名字就填那个
+accounts:
+  main_nickname: ""          # 主账号昵称
+  main_douyin_id: ""        # 主账号抖音号（仅用于核对登录账号）
+  alt_nicknames: []          # 小号昵称列表
+  alt_reply_as_normal_user: true
+browser:
+  local_only: true           # 只用用户本地笔记本浏览器
+  forbid_cloud_browser: true # 禁止云浏览器打开/登录抖音
+  douyin_url: "https://www.douyin.com/user/self?from_tab_name=main&showTab=like"
+trigger:
+  mode: "manual"             # manual=用户发命令才跑一轮；不要擅自改定时
+  phrases: ["抖音回复", "抖音自动回复", "开启抖音自动回复", "抖音私信自动回复", "抖音评论自动回复", "自动回复抖音消息", "抖音自动回评论", "触发抖音自动回复", "帮我实现抖音自动回复"]
+  ignore_duplicate_while_running: true
+reply:
+  prefix: "Muse："          # 大写 Muse + 中文冒号
+  refer_to_owner_as: "他"    # 回复里称账号主人为「他」，不用「主人」
+  chat_only: true            # 只聊天，不生成视频/文档/代码/图片等
+  background_disclosure: "only_when_asked_piecemeal"  # 只在被问到主人时分次透露
+public_background: []        # 允许分次透露的条目，逐条写；空=不透露任何背景
+privacy_never_disclose:
+  - 真实姓名
+  - 单位/学校/住址/电话/邮箱/收入/家庭
+  - 电商/店铺信息
+  - 网络与设备信息（出口IP、云主机、设备型号等）
+record:
+  path: "workspace/your_files/抖音回复记录.md"  # 唯一记录文件
+  keep_latest_groups: 100
+  when_full_delete_oldest: 10
+space:
+  enabled: true
+  name: "抖音回复记录"
+  read_only: true
+windows_trigger:
+  enabled: false             # 可选；默认不用，手动触发
