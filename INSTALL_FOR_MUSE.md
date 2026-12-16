@@ -4,7 +4,7 @@
 
 ## 0. 先读全
 
-依次完整读取：`README.md`、本文件、`docs/PLAYBOOK.template.md`、`config.example.yaml`、`templates/START_PROMPT.md`、`docs/SPACE.md`、`docs/TROUBLESHOOTING.md`、`docs/PRIVACY_AND_SAFETY.md`、`docs/ACCEPTANCE_TESTS.md`、两个 `skills/*/SKILL.md`。触发器仅在用户明确要定时触发时才读 `trigger/README.md` 并安装；默认手动触发，不装、不启用任何定时任务。
+依次完整读取：`README.md`、本文件、`docs/PLAYBOOK.template.md`、`config.example.yaml`、`templates/START_PROMPT.md`、`docs/SPACE.md`、`docs/TROUBLESHOOTING.md`、`docs/PRIVACY_AND_SAFETY.md`、`docs/ACCEPTANCE_TESTS.md`、`docs/REPLY_EXAMPLES.md`、`docs/STATE_AND_MEMORY.md`、两个 `skills/*/SKILL.md`。触发器仅在用户明确要定时触发时才读 `trigger/README.md` 并安装；默认手动触发，不装、不启用任何定时任务。
 
 ## 1. 一次性收集配置（缺什么问什么，不要逐个挤牙膏）
 
